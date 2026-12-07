@@ -48,16 +48,9 @@ Backend and AI software engineer who builds production APIs, data pipelines, and
 
 **Data & AI**
 
-<img src="https://skillicons.dev/icons?i=tensorflow" />
+<img src="https://go-skill-icons.vercel.app/api/icons?i=tensorflow,langchain,ollama,huggingface,pandas,numpy" />
 
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/RAG-0A66C2?style=for-the-badge&logo=openaigym&logoColor=white" />
-<img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<sub>Also: LangGraph · RAG with hybrid retrieval · pgvector · fine-tuning open-source LLMs</sub>
 
 ---
 

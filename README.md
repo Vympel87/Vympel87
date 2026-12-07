@@ -6,6 +6,10 @@
 
 APIs · Data Pipelines · LLM Applications
 
+<img src="https://i.pinimg.com/originals/ee/e0/c1/eee0c1dc806da44930fc6eb26b94a737.gif" width="500" />
+
+<br/><br/>
+
 <a href="https://rafazaky.com"><img src="https://img.shields.io/badge/Portfolio-rafazaky.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://linkedin.com/in/yudhistira-rafazaky-bandono"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:yudhistirarb727@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -43,14 +47,6 @@ Right now I'm building **[curntValv](https://github.com/Vympel87/curntValv)**, a
 ---
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vympel87/Vympel87/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vympel87/Vympel87/output/github-snake.svg" />
-  <img alt="github contribution snake" src="https://raw.githubusercontent.com/Vympel87/Vympel87/output/github-snake.svg" />
-</picture>
-
-<br/>
 
 <img src="https://komarev.com/ghpvc/?username=Vympel87&style=flat-square&color=0A66C2" />
 

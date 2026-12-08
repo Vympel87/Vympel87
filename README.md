@@ -26,7 +26,6 @@ Backend and AI software engineer who builds production APIs, data pipelines, and
 |---|---|---|
 | [curntValv](https://github.com/Vympel87/curntValv) | Postgres change-data-capture pipeline on a Raft-replicated log | Go, PostgreSQL, Raft |
 | [Portwey](https://github.com/Vympel87/Portwey) | Native macOS launcher for running Windows games on Apple Silicon via Wine | Swift, Wine |
-| RAG Chatbot (Thesis) | Chatbot answering from retrieved documents on a fine-tuned small language model | Python, pgvector, hybrid retrieval |
 
 ## Tech Stack
 
